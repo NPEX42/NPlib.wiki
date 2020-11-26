@@ -1,1 +1,1 @@
-Copyright George Venn, 2020
+Copyright George Venn, 2020, MIT License
